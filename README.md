@@ -2,7 +2,10 @@ Deep Learning Model Training Guide
 Table of Contents
 
 Introduction
+
+
 Understanding Deep Learning
+
 [Neural Network Fundamentals](docs/neural-network-fundamentals.md)
 
 [The Training Pipeline](docs/training-pipelines.md)
