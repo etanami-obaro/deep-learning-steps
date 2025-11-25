@@ -6,13 +6,21 @@ Understanding Deep Learning
 [Neural Network Fundamentals](docs/neural-network-fundamentals.md)
 
 [The Training Pipeline](docs/training-pipelines.md)
+
 [Data Preparation](docs/data-preparation.md)
+
 [Model Architecture Design](docs/model-architecture-design.md)
+
 [Training Process](docs/training-process.md)
+
 [Optimization and Hyperparameters](docs/optimization.md)
+
 [Evaluation and Validation](docs/evaluation.md)
+
 [Common Challenges and Solutions](docs/challenges.md)
+
 [Best Practices](docs/best-practice.md)
+
 [Resources](docs/resources.md)
 
 
